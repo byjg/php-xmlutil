@@ -134,8 +134,8 @@ $node->appendObject($object);
 ### Importing nodes from another document
 
 ```php title="Importing nodes from another document"
-// Import nodes from another document or file
-$node->importNodes($otherXmlNode, 'nodeToImport');
+// Copy the children of the first <nodeToImport> element of another document (a DOMNode or a File)
+$node->importNodes($otherXml->DOMDocument(), 'nodeToImport');
 ```
 
 ## Converting to Other Formats

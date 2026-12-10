@@ -1,8 +1,5 @@
 # Changelog - Version 7.0
 
-> **Status: in development.** This document tracks changes landing on the `7.0` branch.
-> Nothing here is released yet, and the contents may still change.
-
 ## Breaking Changes
 
 - `CleanDocument` now removes more content than before, because of the bug fixes below:
@@ -30,9 +27,6 @@
 ### ByJG dependencies
 
 - `byjg/serializer` is now `^7.0`.
-
-While 7.0 is unreleased these resolve to `7.0.x-dev` from each component's
-`7.0` branch, via `minimum-stability: dev` with `prefer-stable: true`.
 
 ## Toolchain
 
